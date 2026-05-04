@@ -1,0 +1,64 @@
+/* 1. Biến màu sắc cho dễ quản lý */
+:root {
+    --brand-green: #84b049;
+    --dark-bg: #04151f;
+    --card-dark: #04232d;
+    --card-light: #e9e9e9;
+}
+
+/* 2. Cài đặt chung */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* 3. Màu nền và chữ tùy chỉnh */
+.bg-custom-dark { background-color: var(--dark-bg) !important; }
+.bg-green { background-color: var(--brand-green) !important; }
+.text-green { color: var(--brand-green); }
+.btn-green { 
+    background-color: var(--brand-green); 
+    color: white; 
+    border-radius: 0; 
+}
+.btn-green:hover { background-color: #6d933b; color: white; }
+
+/* 4. Navbar */
+.navbar-nav .nav-link {
+    color: #fff !important;
+    font-size: 0.9rem;
+}
+
+/* 5. Thiết kế Card */
+.custom-card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.custom-card:hover { transform: translateY(-5px); }
+
+.bg-dark-teal { background-color: var(--card-dark); }
+.bg-light-gray { background-color: var(--card-light); }
+
+.card-top { height: 140px; }
+
+/* 6. Banner ảnh pasta ở giữa */
+.cta-banner {
+    height: 150px;
+    background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), 
+                url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 7. Footer link styling */
+.footer-links li {
+    padding-bottom: 8px;
+    border-bottom: 1px solid #1a2a33;
+    margin-bottom: 8px;
+}
+.footer-links a {
+    color: #888;
+    text-decoration: none;
+}
+.footer-links a:hover { color: var(--brand-green); }
